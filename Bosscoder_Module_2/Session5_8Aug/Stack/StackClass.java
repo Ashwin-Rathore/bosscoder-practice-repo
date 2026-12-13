@@ -1,51 +1,54 @@
 package Bosscoder_Module_2.Session5_8Aug.Stack;
 
-import java.util.ArrayList;
-
 public class StackClass {
-  
 
-        static class Stack{
-        static ArrayList<Integer>list = new ArrayList<>();
-        
-        public static boolean isEmpty(){
-            return list.size() == 0;
-        }//O(1)
-        
-        public static void push(int ele){
-            list.add(ele);
-        } //O(1)
-        
-        public static int pop(){
-            if(isEmpty()){
-                return -1;
-            }
-            
-            int top = list.get(list.size()-1);
-            list.remove(list.size()-1);
-            return top;
-        }//O(1)
-        
-        public static int peek(){
-            if(isEmpty()){
-                return -1;
-            }
-            
-            return list.get(list.size()-1);
-        }//O(1)
-        
-        
-    }//O(1)
+    private int[] arr;
+    private int top;
 
-	public static void main(String[] args) {
-		StackClass.Stack st = new StackClass.Stack();
-		st.push(1); //1
-		st.push(2); // 1 2
-		st.push(3); //1 2 3
-		
-		while(!st.isEmpty()){
-		    System.out.println(st.peek());
-		    st.pop();
-		} // 3 2 1
-	}
+    StackClass(int capacity) {
+        arr = new int[capacity];
+        top = -1;
+    }
+
+    public void push(int val) {
+        if (top == arr.length - 1) {
+            System.out.println("Stack Overflow");
+            return;
+        }
+        top++;
+        arr[top] = val;
+    }
+
+    public int pop() {
+        if (top == -1) {
+            System.out.println("Stack Underflow");
+            return -1;
+        }
+        int value = arr[top];
+        top--;
+        return value;
+    }
+
+    public void printStack() {
+        for (int i : arr) {
+            System.out.println(i);
+        }
+    }
+    // public int isEmpty(){
+    // if(arr)
+    // }
+
+    public static void main(String[] args) {
+        StackClass stack = new StackClass(3);
+        stack.push(10);
+        stack.printStack();
+        stack.push(20);
+        stack.printStack();
+        stack.pop();
+        stack.push(30);
+        stack.pop();
+        stack.pop();
+
+    }
+
 }
