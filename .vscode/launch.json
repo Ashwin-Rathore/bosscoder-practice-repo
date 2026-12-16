@@ -3,6 +3,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "LinkedList",
+      "request": "launch",
+      "mainClass": "Bosscoder_Module_2.Session5_8Aug.LinkedList.LinkedList",
+      "projectName": "bosscoder-practice-repo_f2beb4f"
+    },
+    {
+      "type": "java",
       "name": "StackClass",
       "request": "launch",
       "mainClass": "Bosscoder_Module_2.Session5_8Aug.Stack.StackClass",

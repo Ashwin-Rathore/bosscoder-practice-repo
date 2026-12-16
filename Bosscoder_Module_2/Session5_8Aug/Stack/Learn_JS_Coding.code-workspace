@@ -1,0 +1,16 @@
+{
+  "folders": [
+    {
+      "path": "../../../../../../Javascript/Learn_JS_Coding",
+    },
+    {
+      "path": "../../..",
+    },
+    {
+      "path": "../../../../../../React_Learning",
+    },
+  ],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "React_Learning",
+  },
+}
